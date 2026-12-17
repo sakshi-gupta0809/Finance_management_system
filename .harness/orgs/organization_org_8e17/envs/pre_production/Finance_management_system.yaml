@@ -1,0 +1,7 @@
+environment:
+  name: Finance_management_system
+  identifier: Finance_management_system
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: organization_org_8e17
